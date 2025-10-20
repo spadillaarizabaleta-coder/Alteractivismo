@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía Interactiva: Movimiento Altermundialista</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- AOS (Animate On Scroll) Library for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* Un gris ligeramente más suave */
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: white;
+            border: 4px solid #3b82f6;
+            top: 5px; /* Alineado mejor con el texto */
+            left: -12px; /* Ajuste para el nuevo borde */
+            z-index: 1;
+        }
+        .header-bg {
+            background: linear-gradient(135deg, #111827, #374151);
+        }
+        /* Estilos para la barra de navegación fija */
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.8);
+            border-bottom: 1px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky-nav shadow-md hidden md:block">
+        <div class="container mx-auto px-8">
+            <div class="flex justify-center items-center h-16 space-x-8">
+                <a href="#contexto" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Contexto</a>
+                <a href="#logros" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Logros</a>
+                <a href="#desigualdad" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Desigualdad</a>
+                <a href="#impacto-social" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Impacto</a>
+                <a href="#resistencia" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Resistencia</a>
+                <a href="#articulacion" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">Redes</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-bg text-white p-8 text-center shadow-lg relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="relative z-10" data-aos="fade-down">
+            <h1 class="text-4xl md:text-6xl font-black uppercase tracking-wider">Movimiento Altermundialista</h1>
+            <p class="text-lg md:text-xl mt-2 text-blue-300">Un análisis visual de la resistencia global al neoliberalismo</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="contexto" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900" data-aos="fade-up">1. Contexto y Orígenes</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">El movimiento surgió a mediados de los 90 como respuesta a la globalización neoliberal, en un escenario de crisis, avances tecnológicos y tensiones entre actores globales.</p>
+            
+            <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                <div data-aos="fade-right">
+                    <h3 class="font-bold text-2xl text-gray-800 mb-4">Factores Clave</h3>
+                    <ul class="space-y-4">
+                        <li class="bg-white p-4 rounded-lg shadow-md"><strong>Fin de la Guerra Fría:</strong> Tras 1991, se consolidó el “Consenso de Washington”, impulsando la liberalización económica, privatización y desregulación a nivel mundial.</li>
+                        <li class="bg-white p-4 rounded-lg shadow-md"><strong>Descontento y Crisis:</strong> Las crisis financieras en México (1994), Asia (1997) y Rusia (1998) evidenciaron la volatilidad del sistema y el impacto social negativo de los ajustes estructurales.</li>
+                        <li class="bg-white p-4 rounded-lg shadow-md"><strong>Aliados y Divisiones en Élites:</strong> El movimiento aprovechó las divisiones entre élites y el respaldo de ONGs, sindicatos y académicos para expandir su legitimidad.</li>
+                         <li class="bg-white p-4 rounded-lg shadow-md"><strong>Desarrollo Tecnológico:</strong> El auge de internet permitió una movilización y coordinación global sin precedentes.</li>
+                    </ul>
+                </div>
+                <div data-aos="fade-left">
+                     <h3 class="font-bold text-2xl text-gray-800 mb-4">Eventos Catalizadores</h3>
+                    <div class="relative max-w-3xl mx-auto pl-6 border-l-4 border-blue-500/50">
+                        <!-- Timeline Item 1 -->
+                        <div class="mb-8 timeline-item">
+                            <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-500">
+                                <span class="font-bold text-blue-600 text-sm">1994</span>
+                                <h3 class="font-bold text-xl mb-2">Levantamiento Zapatista</h3>
+                                <p class="text-gray-600">La insurrección del EZLN en Chiapas coincidió con la entrada en vigor del TLCAN y se convirtió en un referente global de resistencia.</p>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item">
+                           <div class="bg-white p-6 rounded-lg shadow-xl border-l-4 border-blue-500">
+                                <span class="font-bold text-blue-600 text-sm">1999</span>
+                                <h3 class="font-bold text-xl mb-2">Protestas de Seattle</h3>
+                                <p class="text-gray-600">La movilización masiva contra la cumbre de la OMC marcó la irrupción visible del movimiento a nivel internacional.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="logros" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-aos="fade-up">2. Estado Actual y Principales Logros</h2>
+             <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Aunque el movimiento no posee la visibilidad mediática de los años 2000, sus redes e ideas persisten, influyendo en luchas contemporáneas contra el extractivismo, la desigualdad y el cambio climático.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <!-- Logro 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-xl" data-aos="fade-up-right">
+                    <h3 class="font-bold text-xl mb-2">Influencia en el Discurso Público</h3>
+                    <p class="text-gray-600">Introdujo en la agenda global temas como la injusticia de la deuda externa, la especulación financiera, el comercio justo y la crítica al poder corporativo.</p>
+                </div>
+                <!-- Logro 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-xl" data-aos="fade-up-left">
+                    <h3 class="font-bold text-xl mb-2">Condonación de la Deuda Externa</h3>
+                    <p class="text-gray-600">En 2005, el G8 canceló la totalidad de la deuda de 18 países, beneficiando a 38 naciones con <span class="font-bold text-blue-600">100.000 millones de dólares</span>.</p>
+                </div>
+                <!-- Logro 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-xl" data-aos="fade-up-right">
+                    <h3 class="font-bold text-xl mb-2">Tasa Tobin (ATTAC)</h3>
+                    <p class="text-gray-600">La propuesta para gravar las transacciones financieras fue adoptada parcialmente en varios países de Europa.</p>
+                </div>
+                 <!-- Logro 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-xl" data-aos="fade-up-left">
+                    <h3 class="font-bold text-xl mb-2">Alternativas Sostenibles</h3>
+                    <p class="text-gray-600">El modelo de Comercio Justo se consolidó, agrupando a más de <span class="font-bold text-blue-600">2 millones de productores</span> en 75 países.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="desigualdad" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900" data-aos="fade-up">3. Estructuras de Desigualdad</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Estas desigualdades son producto de decisiones políticas que favorecen a las élites mediante evasión fiscal y desinversión en servicios públicos esenciales.</p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Chart 1: Riqueza Global -->
+                <div class="bg-white p-6 rounded-lg shadow-xl flex flex-col items-center" data-aos="fade-up-right">
+                    <h3 class="font-bold text-xl text-center mb-4">Riqueza Global: El 1% vs. el Resto</h3>
+                    <p class="text-center text-sm text-gray-500 mb-4">El 1% más rico posee más del doble de riqueza que 6.900 millones de personas (Oxfam, 2022).</p>
+                    <div class="relative w-full h-80 md:h-96 max-w-sm mx-auto">
+                        <canvas id="riquezaGlobalChart"></canvas>
+                    </div>
+                </div>
+                <!-- Chart 2: Riqueza Colombia -->
+                <div class="bg-white p-6 rounded-lg shadow-xl flex flex-col items-center" data-aos="fade-up-left">
+                    <h3 class="font-bold text-xl text-center mb-4">Concentración en Colombia</h3>
+                     <p class="text-center text-sm text-gray-500 mb-4">El 1% controla el 33% de la riqueza, mientras la mitad más pobre solo posee el 4% (Oxfam, 2025).</p>
+                    <div class="relative w-full h-80 md:h-96 max-w-sm mx-auto">
+                        <canvas id="riquezaColombiaChart"></canvas>
+                    </div>
+                </div>
+                 <!-- Chart 3: Riqueza vs Pobreza LATAM -->
+                <div class="bg-white p-6 rounded-lg shadow-xl flex flex-col items-center" data-aos="fade-up-right">
+                    <h3 class="font-bold text-xl text-center mb-4">Paradoja en América Latina</h3>
+                    <p class="text-center text-sm text-gray-500 mb-4">La riqueza de 98 milmillonarios equivale al PIB de Chile y Ecuador juntos, mientras 172 millones viven en pobreza.</p>
+                    <div class="relative w-full h-80 md:h-96">
+                        <canvas id="pobrezaLatamChart"></canvas>
+                    </div>
+                </div>
+                <!-- Chart 4: Gini -->
+                <div class="bg-white p-6 rounded-lg shadow-xl flex flex-col items-center" data-aos="fade-up-left">
+                    <h3 class="font-bold text-xl text-center mb-4">Coeficiente de Gini: LATAM</h3>
+                     <p class="text-center text-sm text-gray-500 mb-4">Colombia y Brasil se encuentran entre los países con mayor desigualdad medida por el índice Gini (2023).</p>
+                    <div class="relative w-full h-80 md:h-96 max-w-sm mx-auto">
+                        <canvas id="giniChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="impacto-social" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-aos="fade-up">4. El Costo Humano de la Desigualdad</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <!-- Stat 1 -->
+                <div class="bg-blue-600 text-white p-6 rounded-lg shadow-xl flex flex-col justify-center" data-aos="flip-up">
+                    <div class="text-3xl md:text-5xl font-black count-up" data-target="14000000">0</div>
+                    <p class="mt-2 text-sm md:text-base">USD por hora: Aumento de fortuna de los 5 más ricos desde 2020.</p>
+                </div>
+                <!-- Stat 2 -->
+                <div class="bg-yellow-500 text-white p-6 rounded-lg shadow-xl flex flex-col justify-center" data-aos="flip-up" data-aos-delay="100">
+                    <div class="text-3xl md:text-5xl font-black count-up" data-target="5000000000">0</div>
+                    <p class="mt-2 text-sm md:text-base">Personas se empobrecieron en el mismo período.</p>
+                </div>
+                <!-- Stat 3 -->
+                <div class="bg-red-500 text-white p-6 rounded-lg shadow-xl flex flex-col justify-center" data-aos="flip-up" data-aos-delay="200">
+                    <div class="text-3xl md:text-5xl font-black count-up" data-target="21300">0</div>
+                    <p class="mt-2 text-sm md:text-base">Muertes diarias causadas directamente por la desigualdad.</p>
+                </div>
+                <!-- Stat 4 -->
+                <div class="bg-gray-700 text-white p-6 rounded-lg shadow-xl flex flex-col justify-center" data-aos="flip-up" data-aos-delay="300">
+                    <div class="text-3xl md:text-5xl font-black count-up" data-target="37">0</div>
+                    <p class="mt-2 text-sm md:text-base">Países usaron fuerza letal en protestas (incl. Perú, Colombia, México).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="resistencia" class="mb-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900" data-aos="fade-up">5. Resistencia Política y Protesta Global</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">Las políticas de libre comercio y desregulación han profundizado la precarización social, impulsando protestas masivas que exigen un cambio de modelo.</p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                 <!-- Protest Chart -->
+                <div class="bg-white p-6 rounded-lg shadow-xl" data-aos="fade-right">
+                    <h3 class="font-bold text-xl text-center mb-4">Protestas Globales por Causa (2006-2020)</h3>
+                    <p class="text-center text-sm text-gray-500 mb-4">Se registraron 1.503 protestas por déficit democrático y 897 por justicia global (FES, 2021).</p>
+                    <div class="relative w-full h-96">
+                        <canvas id="protestasChart"></canvas>
+                    </div>
+                </div>
+                <!-- Resistance Hotspots -->
+                <div data-aos="fade-left" data-aos-delay="100">
+                    <h3 class="font-bold text-xl text-center mb-4">Demandas Centrales</h3>
+                    <p class="text-center text-gray-600 mb-6">La resistencia colectiva se manifiesta en movimientos que enfrentan la mercantilización de la vida con propuestas de solidaridad y equidad.</p>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start bg-white p-4 rounded-lg shadow-md"><span class="font-semibold text-blue-600 mr-3 text-2xl">⚖️</span> <div><span class="font-bold">Justicia Fiscal:</span> Poner fin a la evasión de impuestos de las élites y corporaciones.</div></li>
+                        <li class="flex items-start bg-white p-4 rounded-lg shadow-md"><span class="font-semibold text-blue-600 mr-3 text-2xl">🛡️</span> <div><span class="font-bold">Protección Social:</span> Inversión en servicios públicos universales como salud y educación.</div></li>
+                        <li class="flex items-start bg-white p-4 rounded-lg shadow-md"><span class="font-semibold text-blue-600 mr-3 text-2xl">🗳️</span> <div><span class="font-bold">Democracia Participativa:</span> Superar la mercantilización de la vida con propuestas de solidaridad y equidad.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="articulacion" class="mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900" data-aos="fade-up">6. Redes y Articulación Global</h2>
+            <p class="max-w-3xl mx-auto text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="100">El movimiento es un “movimiento de movimientos” descentralizado. Su principal espacio de articulación es el Foro Social Mundial (FSM), fundado en 2001 como contrapunto a Davos.</p>
+             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center mb-12">
+                <div class="bg-white p-4 rounded-lg shadow-lg" data-aos="zoom-in-up"><h4 class="font-bold text-blue-600">Foro Social Mundial</h4><p class="text-sm text-gray-500">Consigna: "Otro mundo es posible"</p></div>
+                <div class="bg-white p-4 rounded-lg shadow-lg" data-aos="zoom-in-up" data-aos-delay="100"><h4 class="font-bold text-blue-600">Redes Tecnológicas</h4><p class="text-sm text-gray-500">Comunicación autónoma (RiseUp, Mastodon)</p></div>
+                <div class="bg-white p-4 rounded-lg shadow-lg" data-aos="zoom-in-up" data-aos-delay="200"><h4 class="font-bold text-blue-600">Nuevas Alianzas</h4><p class="text-sm text-gray-500">Movimientos indígenas, feministas y ambientalistas</p></div>
+            </div>
+            <h3 class="text-2xl font-bold text-center mb-8 text-gray-800" data-aos="fade-up">Organizaciones Clave</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 text-center">
+                 <div class="bg-white p-4 rounded-lg shadow-lg transition-transform transform hover:-translate-y-2" data-aos="zoom-in-up"><h4 class="font-bold text-blue-600">Vía Campesina</h4><p class="text-sm text-gray-500">Soberanía Alimentaria</p></div>
+                 <div class="bg-white p-4 rounded-lg shadow-lg transition-transform transform hover:-translate-y-2" data-aos="zoom-in-up" data-aos-delay="50"><h4 class="font-bold text-blue-600">ATTAC</h4><p class="text-sm text-gray-500">Control Financiero</p></div>
+                 <div class="bg-white p-4 rounded-lg shadow-lg transition-transform transform hover:-translate-y-2" data-aos="zoom-in-up" data-aos-delay="100"><h4 class="font-bold text-blue-600">Marcha Mundial de las Mujeres</h4><p class="text-sm text-gray-500">Feminismo Global</p></div>
+                 <div class="bg-white p-4 rounded-lg shadow-lg transition-transform transform hover:-translate-y-2" data-aos="zoom-in-up" data-aos-delay="150"><h4 class="font-bold text-blue-600">Amigos de la Tierra</h4><p class="text-sm text-gray-500">Justicia Ambiental</p></div>
+                 <div class="bg-white p-4 rounded-lg shadow-lg transition-transform transform hover:-translate-y-2" data-aos="zoom-in-up" data-aos-delay="200"><h4 class="font-bold text-blue-600">Oxfam Internacional</h4><p class="text-sm text-gray-500">Lucha contra la Pobreza</p></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="header-bg text-white p-8 text-center mt-12">
+        <h2 class="text-3xl font-bold mb-4">Conclusión</h2>
+        <p class="text-lg mb-4 text-blue-300 max-w-4xl mx-auto">El movimiento altermundialista constituye una respuesta estructural frente al neoliberalismo, la desigualdad y la concentración de poder económico.</p>
+        <p class="text-lg font-bold max-w-4xl mx-auto">A través de la resistencia colectiva, la articulación global y las alternativas solidarias, el movimiento sostiene su vigencia en las luchas actuales por justicia fiscal, democracia real y equidad social, especialmente en América Latina.</p>
+    </footer>
+
+    <section id="referencias" class="py-16 bg-gray-200">
+        <div class="container mx-auto px-4 md:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-aos="fade-up">Referencias</h2>
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up">
+                <ul class="list-disc list-inside space-y-3 text-gray-700 text-sm">
+                    <li>ACLED. (2019–2024). Latin America and Caribbean Dataset.</li>
+                    <li>Amnistía Internacional. (2023). Informe sobre represión y derechos humanos.</li>
+                    <li>CADTM – Comité para la Abolición de las Deudas Ilegítimas. (s. f.). Cancelación de la deuda externa.</li>
+                    <li>CEPAL. (2023). Panorama social de América Latina y el Caribe. Naciones Unidas.</li>
+                    <li>Friedrich-Ebert-Stiftung. (2021). World Protests: A Study of Key Protest Issues in the 21st Century.</li>
+                    <li>Klein, N. (2007). La doctrina del shock. Paidós.</li>
+                    <li>Oxfam. (2022, mayo 24). Cinco datos escandalosos sobre las desigualdades extremas.</li>
+                    <li>Oxfam. (2024). Desigualdad S.A.: Concentración de riqueza global.</li>
+                    <li>Oxfam Colombia. (2025, abril 9). Desigualdad en América Latina y el Caribe.</li>
+                    <li>RedCLADE. (2022). Informe de participación en el Foro Social Mundial México 2022.</li>
+                    <li>Tarrow, S. (2011). Power in Movement: Social Movements and Contentious Politics. Cambridge University Press.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800, // animation duration
+            once: true,    // whether animation should happen only once - while scrolling down
+        });
+        
+        // --- Animated Counter Script ---
+        const animateCountUp = (el) => {
+            const target = parseInt(el.dataset.target, 10);
+            const duration = 2000; // 2 seconds
+            let start = null;
+
+            const step = (timestamp) => {
+                if (!start) start = timestamp;
+                const progress = Math.min((timestamp - start) / duration, 1);
+                let currentValue = Math.floor(progress * target);
+                
+                if (target > 1000000000) {
+                     el.innerText = (currentValue / 1000000000).toFixed(1) + ' MIL M';
+                } else if (target > 1000000) {
+                     el.innerText = (currentValue / 1000000).toFixed(1) + ' M';
+                } else {
+                    el.innerText = currentValue.toLocaleString('de-DE'); // Using German locale for dot separators
+                }
+
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                     if (target > 1000000000) {
+                        el.innerText = (target / 1000000000).toFixed(0) + ' MIL M';
+                    } else if (target > 1000000) {
+                         el.innerText = (target / 1000000).toFixed(0) + ' M';
+                    } else {
+                       el.innerText = target.toLocaleString('de-DE');
+                    }
+                }
+            };
+            window.requestAnimationFrame(step);
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCountUp(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        document.querySelectorAll('.count-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- Chart.js Configuration ---
+        const chartColors = {
+            primary: '#3b82f6',
+            secondary: '#ef4444',
+            tertiary: '#f97316',
+            yellow: '#eab308',
+            gray: '#6b7280',
+            lightGray: '#d1d5db',
+        };
+
+        const defaultChartOptions = {
+            maintainAspectRatio: false,
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        color: chartColors.gray,
+                        font: { family: "'Inter', sans-serif", size: 14 },
+                        padding: 20
+                    }
+                },
+                tooltip: {
+                    backgroundColor: '#111827',
+                    titleColor: '#ffffff',
+                    bodyColor: '#ffffff',
+                    titleFont: { family: "'Inter', sans-serif", size: 14 },
+                    bodyFont: { family: "'Inter', sans-serif", size: 12 },
+                    padding: 12,
+                    cornerRadius: 6,
+                }
+            },
+            layout: { padding: 10 }
+        };
+
+        // --- Chart Definitions ---
+        new Chart(document.getElementById('riquezaGlobalChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['1% más rico', 'Resto del mundo (6.900M personas)'],
+                datasets: [{
+                    data: [67, 33],
+                    backgroundColor: [chartColors.secondary, chartColors.primary],
+                    borderColor: '#ffffff',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: { ...defaultChartOptions, plugins: { ...defaultChartOptions.plugins, legend: { ...defaultChartOptions.plugins.legend, display: true } } }
+        });
+
+        new Chart(document.getElementById('riquezaColombiaChart'), {
+            type: 'pie',
+            data: {
+                labels: ['1% más rico', '50% más pobre', 'Resto de la población'],
+                datasets: [{
+                    data: [33, 4, 63],
+                    backgroundColor: [chartColors.secondary, chartColors.tertiary, chartColors.primary],
+                    borderColor: '#ffffff',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: { ...defaultChartOptions, plugins: { ...defaultChartOptions.plugins, legend: { ...defaultChartOptions.plugins.legend, display: true } } }
+        });
+        
+        new Chart(document.getElementById('pobrezaLatamChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Pobreza (personas)', 'Riqueza de 98 milmillonarios (USD)'],
+                datasets: [{
+                    label: 'Pobreza vs Riqueza de Élites (LATAM)',
+                    data: [172000000, 480000000000],
+                    backgroundColor: [chartColors.tertiary, chartColors.primary],
+                    borderRadius: 6,
+                    barPercentage: 0.5
+                }]
+            },
+            options: {
+                ...defaultChartOptions,
+                scales: {
+                    y: { type: 'logarithmic', beginAtZero: true, grid: { color: chartColors.lightGray, borderDash: [2, 2] }, ticks: { color: chartColors.gray } },
+                    x: { grid: { display: false }, ticks: { color: chartColors.gray } }
+                },
+                plugins: { ...defaultChartOptions.plugins, legend: { display: false } }
+            }
+        });
+
+
+        new Chart(document.getElementById('giniChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Colombia', 'Brasil'],
+                datasets: [{
+                    label: 'Coeficiente de Gini',
+                    data: [54.8, 53.9],
+                    backgroundColor: [chartColors.primary, chartColors.tertiary],
+                    borderRadius: 6,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                ...defaultChartOptions,
+                scales: {
+                    y: { beginAtZero: true, max: 60, grid: { color: chartColors.lightGray, borderDash: [2, 2] }, ticks: { color: chartColors.gray } },
+                    x: { grid: { display: false }, ticks: { color: chartColors.gray } }
+                },
+                plugins: { ...defaultChartOptions.plugins, legend: { display: false } }
+            }
+        });
+
+        new Chart(document.getElementById('protestasChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Déficit Democrático', 'Justicia Global'],
+                datasets: [{
+                    label: 'Número de Protestas (2006-2020)',
+                    data: [1503, 897],
+                    backgroundColor: [chartColors.primary, chartColors.tertiary],
+                    borderRadius: 6,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                ...defaultChartOptions,
+                scales: {
+                    y: { beginAtZero: true, grid: { color: chartColors.lightGray, borderDash: [2, 2] }, ticks: { color: chartColors.gray } },
+                    x: { grid: { display: false }, ticks: { color: chartColors.gray } }
+                },
+                plugins: { ...defaultChartOptions.plugins, legend: { display: false } }
+            }
+        });
+
+    </script>
+</body>
+</html>
+
